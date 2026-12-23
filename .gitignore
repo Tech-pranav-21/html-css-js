@@ -41,3 +41,9 @@ temp/
 *.tmp
 *.bak
 *.orig
+
+# Planned / Incomplete Learning Folders
+/03-JavaScript/
+/04-Web-Development-Concepts/
+/06-Major-Projects/
+/07-Notes-and-Resources/
